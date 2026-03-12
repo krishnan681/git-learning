@@ -13,3 +13,6 @@ push an existing repository
 git remote add origin _______________________________________________________
 git branch -M main
 git push -u origin main
+
+
+for pushing only specific files
